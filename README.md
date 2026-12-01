@@ -7,3 +7,6 @@ tested in arch linux and windows 10
 works perfectly fine on arch linux
 
 made another file for windows with auto installer will tryna fix bugs on the gamepad
+
+<img width="798" height="551" alt="image" src="https://github.com/user-attachments/assets/73fa2443-df99-47f1-bf32-52582ce746b0" />
+
